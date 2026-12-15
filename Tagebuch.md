@@ -17,4 +17,4 @@ Ich habe mit der Funktion 'travel' begonnen, bei dem der Spieler mittels Index a
 
 15.12.2026
 ---
-Endlich funktioniert die Funktion 'travel'. Der Spieler muss jetzt nur das Kürzel (einen Buchstaben) des Ortes eingeben, nicht den Index. Die Ausgaben 'Du bist doch schon da.' und 'Du kannst diesen Ort nicht erreichen.' müssen noch gemacht werden.
+Endlich funktioniert die Funktion 'travel'. Der Spieler muss jetzt nur das Kürzel (einen Buchstaben) des Ortes eingeben, nicht den Index. Die Ausgaben 'Du bist schon da.' und 'Du kannst diesen Ort nicht erreichen.' wurden nachträglich implementiert.
