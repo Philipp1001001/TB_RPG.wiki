@@ -1,11 +1,14 @@
 26.11.2026
 ---
+Das erste Coaching fiel in Punkto Ideensammeln recht dürftig aus. Sprich, ich hatte noch gar keine Vorstellung von einem Projekt.
 
 03.12.2026
 ---
+Nach intensivem Überlegen, fiel die Wahl auf ein Projekt, welches thematisch nahe in dem Projekt liegt, an welchem ich nur so zum Spaß privat arbeitete. Einem Algorithmus, welchen den Tagesablauf und Bewegung eines NPCs in einem Fantasy Spiel ausgibt.
 
 10.12.2026
 ---
+Mein ursprünglicher Plan wurde nach dem ich von 'scanf' erfahren habe fast komplett geändert. Mein Projekt ist von nun an ein Text-basiertes Fantasy Rollenspiel.
 
 11.12.2026
 ---
@@ -21,6 +24,8 @@ Endlich funktioniert die Funktion 'travel'. Der Spieler muss jetzt nur das Kürz
 
 17.12.2026
 ---
+Um die Struktur viel übersichtlicher und schöner zu machen, habe ich sie stark überarbeitet. Zusätzlich werde ich mehr mit einer Karte arbeiten, auf der sich der Spieler bewegen kann.
 
-18.12.2026
+18.12.2026 (Coaching)
 ---
+Nach intensivem Auseinandersetzen mit den gut strukturieren eines Programmes, ist mein Code jetzt viel ansehnlicher. Die Funktion Kampf wurde funktional implementiert und läuft (endlich) Fehler frei. Das einlesen eines Gegners aus einer csv-Datei
