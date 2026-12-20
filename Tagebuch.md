@@ -32,4 +32,4 @@ Nach intensivem Auseinandersetzen mit den gut strukturieren eines Programmes, is
 
 19.12.2026
 ---
-Erstellen und Anzeigen einer Karte wurde implementiert, eine Karte (Dorf) wurde erstellt, weitere folgen. Jetzt ist es möglich sich auf einer karte zu bewegen und mit schen zu interagieren.
+Erstellen und Anzeigen einer Karte wurde implementiert, eine Karte (Dorf) wurde erstellt, weitere folgen. Jetzt ist es möglich sich auf einer karte zu bewegen und mit Sachen zu interagieren. Reisen ist jetzt möglich (bis jetzt nur reise Spots für Dorf implementiert).
