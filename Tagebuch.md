@@ -4,7 +4,7 @@ Das erste Coaching fiel in Punkto Ideensammeln recht dürftig aus. Sprich, ich h
 
 03.12.2026 (Coaching)
 ---
-Nach intensivem Überlegen, fiel die Wahl auf ein Projekt, welches thematisch nahe in dem Projekt liegt, an welchem ich nur so zum Spaß privat arbeitete. Einem Algorithmus, welchen den Tagesablauf und Bewegung eines NPCs in einem Fantasy Spiel ausgibt.
+Nach intensivem Überlegen, fiel die Wahl auf ein Projekt, welches thematisch nahe in dem Projekt liegt, an welchem ich privat, nur so zum Spaß privat arbeitete. Einem Algorithmus, welchen den Tagesablauf und Bewegung eines NPCs in einem Fantasy Spiel ausgibt.
 
 10.12.2026 (Coaching)
 ---
